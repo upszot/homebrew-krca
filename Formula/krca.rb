@@ -3,8 +3,8 @@ class Krca < Formula
 
   desc "Audit CPU, memory, requests and limits of Kubernetes containers"
   homepage "https://github.com/upszot/kubectl-resource-container-audit"
-  url "https://files.pythonhosted.org/packages/77/4d/8a704b611c1e46cf6937db85706541407da195b1d426bafed99e309ee749/krca-6.2.0.tar.gz"
-  sha256 "125edc2cbf014f2835a3f50d71ef9d7fc276329bb699ba3aa29ecc1a7936a561"
+  url "https://files.pythonhosted.org/packages/84/3c/d11b1bbd04f0d6ff7440e2ccb0a99c5ee22d2f4035bd61d6425734e99336/krca-6.2.1.tar.gz"
+  sha256 "0de38f98e080a748454a12f4890d0b2f7e91c6bbf473fb5cbff0e94063637b90"
   license "GPL-3.0-or-later"
 
   depends_on "python@3.12"
